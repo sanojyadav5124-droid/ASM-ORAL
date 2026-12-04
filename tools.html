@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071827">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Marine Examiner">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="description" content="Offline-first AI Marine Examiner for maritime oral examination practice">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="src/app.css">
+<title>AI Marine Examiner V2.0-rc2</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">⚓</span><div><b>AI MARINE EXAMINER</b><small>V2.0-rc2 · Examiner and review candidate</small></div></div>
+  <span id="offlineBadge" class="status">ONLINE</span>
+</header>
+<div id="updateNotice" class="update-notice" hidden><span>A new version is ready.</span><button id="applyUpdateBtn">Update now</button></div>
+
+<main id="home" class="shell">
+<section class="hero card">
+  <div><p class="eyebrow">V2.0-rc2 · ONE APP · ALL DEVICES</p><h1>Your maritime oral preparation, organised.</h1>
+  <p class="muted">One responsive application for iPhone, Android, tablet and computer. Install once, use online or offline, and keep your examination data on your device.</p></div>
+  <div class="hero-actions"><a class="primary" href="oral.html">Start Master FG oral</a><button data-view="practice">Practice questions</button></div>
+</section>
+<section class="card" id="setupWizard"><h2>Start here · Setup & readiness</h2><p>Check this device, install your study pack and prepare for offline practice.</p><div id="readiness" aria-live="polite"></div><div class="controls"><button id="checkReady">Refresh readiness</button><button id="persistStorage">Request persistent storage</button><button data-view="centre">Manage private knowledge</button><button data-view="diagnostics">Device and voice checks</button><button data-view="backup">Backup / transfer</button></div><p id="storageMessage" aria-live="polite"></p><p class="muted">After setup, disconnect internet and reopen the app to verify offline operation. AI and voice require separate tests.</p></section><section class="grid"><button class="navcard card" data-view="centre"><h2>Knowledge Centre</h2><p>Import, add and amend private knowledge.</p></button><button class="navcard card" data-view="practice"><h2>Practice Centre</h2><p>Flashcards, full answers and revision.</p></button><button class="navcard card" data-view="issues"><h2>Knowledge & Bug Reports</h2><p>Review issues and corrections.</p></button><button class="navcard card" data-view="visual"><span>⚓</span><h2>Visual Oral</h2><p>ROR and IALA cards · private offline practice.</p></button>
+<button class="navcard card" data-view="definitions"><span>📜</span><h2>Definitions</h2><p>Private wording practice.</p></button>
+<button class="navcard card" data-view="study"><span>📚</span><h2>Study</h2><p>Question bank with essential answer points and follow-ups.</p></button>
+<button class="navcard card" data-view="exam"><span>🎙️</span><h2>Mock Oral</h2><p>Examiner asks, listens, evaluates and follows up.</p></button>
+<button class="navcard card" data-view="knowledge"><span>🗂️</span><h2>Knowledge</h2><p>Import Markdown knowledge into the local database.</p></button>
+<button class="navcard card" data-view="curriculum"><span>🧭</span><h2>Question Manager</h2><p>Create structured questions and link local maritime references.</p></button>
+<button class="navcard card" data-view="knowledge-search"><span>🔎</span><h2>Reference Search</h2><p>Search your stored maritime references offline.</p></button>
+<button class="navcard card" data-view="performance"><span>📈</span><h2>Performance</h2><p>Topic scores and revision priorities.</p></button>
+<button class="navcard card" data-view="history"><span>📊</span><h2>History</h2><p>Scores, missed points and safety flags from previous exams.</p></button>
+<button class="navcard card" data-view="diagnostics"><span>📱</span><h2>Device Diagnostics</h2><p>Check browser, offline cache, storage and device capabilities.</p></button>
+<button class="navcard card" data-view="ai"><span>🧠</span><h2>Local AI Benchmark</h2><p>Test a small local language model without changing the core app.</p></button>
+<button class="navcard card" data-view="backup"><span>🛟</span><h2>Backup & Restore</h2><p>Export or restore your local questions, knowledge and history.</p></button>
+</section>
+<section class="card setup">
+  <div><p class="eyebrow">DEVICE & OFFLINE STATUS</p><div id="deviceChecks" class="checks"></div></div>
+  <div class="setup-actions"><button id="installBtn" hidden>Install App</button><button id="seedBtn">Load Demo Questions</button></div>
+</section>
+<section class="card install-note">
+  <p class="eyebrow">FIRST-TIME INSTALL</p>
+  <p><b>One deployment:</b> publish this folder once to an HTTPS host. Open the same address on iPhone, Android, tablet or computer. The layout adapts to the screen and each platform uses its own installation flow.</p>
+  <p><b>iPhone/iPad:</b> open in Safari → Share → Add to Home Screen. <b>Android:</b> open in Chrome → Install app / Add to Home Screen. <b>Windows/macOS:</b> use the browser install icon or menu when available. You can also use the hosted app directly in a browser.</p>
+  <p><b>Offline:</b> first open the application online and allow it to cache. Then test offline. Browser capabilities such as speech recognition and local AI vary by device.</p>
+</section>
+</main>
+
+<div id="view" class="view" hidden></div>
+
+<script src="src/platform.js"></script>
+<script src="src/db.js"></script>
+<script src="src/markdown.js"></script>
+<script src="src/speech.js"></script>
+<script src="src/examiner.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/retrieval.js"></script>
+<script src="src/curriculum.js"></script>
+<script src="src/ingestion.js"></script>
+
+<script src="src/definitions.js"></script>
+<script src="src/visual.js"></script>
+<script src="src/issues.js"></script>
+<script src="src/practice.js"></script>
+<script src="src/centre.js"></script>
+<script src="src/advisory.js"></script>
+<script src="src/final-tools.js"></script>
+<script src="src/app.js"></script>
+<script src="src/setup.js"></script>
+</body></html>

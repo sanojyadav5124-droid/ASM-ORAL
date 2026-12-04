@@ -1,1 +1,20 @@
-# ASM-ORAL
+# AI Marine Examiner V1.0 — deployment candidate
+
+## Deploy
+1. Export a full backup from the old app before upgrading. Keep it private.
+2. Extract this ZIP. Replace the publishing-root files in your GitHub Pages repository. Delete the old knowledge directory and src/asm-pack.js from the repository; uploading over existing files alone does not delete them. Retain your own deployment configuration and CNAME if applicable. Old Git history may still contain legacy files; use a fresh clean repository if public exposure is a concern.
+3. Enable GitHub Pages for the chosen branch/root. Open the HTTPS Pages URL. Accept the update if prompted. Reload once after service-worker installation.
+4. Click Load Demo Questions to install 50 original sample Q&A records. Open Practice or Mock Oral. No AI download required for these basic functions.
+5. Open Knowledge Centre and import Marine_Master_Knowledge_V1_0.json (separate private file). Do not commit it to GitHub. The three packs merge by ID; existing IDs are retained. Use Knowledge Centre rather than older individual replace-import controls.
+6. For iPhone, open the URL in Safari and use Share > Add to Home Screen. On Windows, use a supported browser's install option if available.
+7. Test online, then enable airplane mode and reopen. Verify Practice, Visual Oral, Definitions, and imported knowledge oral under Mock Oral. Camera, speech and optional local AI depend on browser/device capabilities. Typed answers remain available.
+8. Export full backup regularly via Knowledge Centre > Backup / restore. Full restore replaces local data after confirmation. Master export includes base packs, not correction overlays or progress; use full backup for device transfer.
+
+## Limits
+This is a deployment candidate, not a certified examination system. Sample rubrics and imported source answers are not independently verified. Imported knowledge oral is unscored, with answer reveal and report button; no adaptive AI or saved history in this mode. Existing rubric-based mock oral remains available. Demo questions require clicking Load Demo Questions; visual and definition modules require private packs. No automatic deletion of existing local legacy data. Master import commits one pack at a time. Surveyor behaviour integration and statutory verification remain pending. Browser/device acceptance tests have not been run. Optional local AI may require initial online model downloads; speech availability varies. No paid API is required for basic practice.
+
+## V1.1.0 upgrade
+Back up V1.0 first. Replace extracted application files at the same GitHub Pages publishing root. Keep the same origin and path; open online and select Update now, then reload. Do not clear site data. Header should read V1.1.0. No private pack reimport or database migration is required on the same browser profile. Mock Oral > Technical oral rehearsal (advisory) > select subject > Start session. Submit each answer, continue to one follow-up, finish and save. Export saved rehearsals from that screen; full backup includes them. Local microphone requires browser support; typing is the fallback. The advisory engine uses lexical matching, not semantic scoring. Follow-up patterns reflect a sample of reported oral experiences (topic chaining and requests for clarification); no source document is bundled. No verified competency grades. Browser acceptance tests remain pending. UI redesign deferred.
+
+## V1.1.2 upgrade
+Export a full backup first. Replace application files in the existing deployment, keeping the same origin. For AI Studio, update the existing project source and redeploy using its supported workflow. Open online and accept the update; confirm V1.1.2. Import Marine_Oral_Questions_V1_1_2.json in Knowledge Centre (or the updated master JSON on a fresh installation). Technical oral rehearsal automatically uses the oral pack when present. Existing technical flashcards are unchanged. Oral questions are automated candidates, not reviewed rubrics; reference text is the linked full technical answer, not a focused verified answer. Unlinked questions show no confirmed source answer. Related links are lexical suggestions. No competency scoring. Existing IDs merge without replacement. Browser acceptance testing pending.

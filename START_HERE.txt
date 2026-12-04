@@ -1,0 +1,11 @@
+MASTER FG RELEASE CANDIDATE 2
+For AI Studio deployment, read DEPLOY_AI_STUDIO.md first.
+Windows portable: Extract the whole ZIP and open public/index.html in Edge. Keep the folder in one location. History for a local file is browser-dependent and separate from localhost history.
+Windows installed mode or previous localhost history: Extract the whole ZIP. With Python 3 and its py launcher installed, double-click START_WINDOWS.bat. Keep the console open. If the page opens before the server starts, refresh. Choose Start oral from the header. Open Guide for instructions for each tab.
+iPhone: Serve the extracted folder from a private HTTPS static host. Open the site in Safari and use Share > Add to Home Screen. On first use stay online until the offline cache finishes installing. Reopen once in airplane mode to confirm. No public deployment is included.
+Candidate camera: During an oral select Enable camera. Allow access to see your own live preview. Switch it off at any time. If permission is unavailable you can continue answering. Camera video is not recorded.
+Voice is the default. Tap Speak answer, allow the microphone, review the transcript and select Submit answer. Type or edit opens the keyboard. If recognition fails, the writing box opens with any transcript preserved.
+Practice draws 10 questions without repeats. Submit or skip to see the model answer and citation. Manual sessions use the 5 prepared sets of 10. Answer the main and follow-up before revealing the rubric. Tick each demonstrated idea and record the follow-up separately. Finish session saves completed reviews; the current unanswered question is omitted. Open a saved session to see your answers.
+History stays on this browser and origin. Keep old v3.0 reports in the original app. Its automatic marks use a different scale. This release starts a separate reviewed-session history. The shell's existing mock and study tools remain separate.
+
+An active oral saves on this browser while you type or mark. After reopening, choose Resume oral. Use one active oral per browser profile.

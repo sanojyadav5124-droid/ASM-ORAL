@@ -1,0 +1,10 @@
+# Master FG Marine Examiner · deployment trial
+
+1. Extract the ZIP. Place the extracted contents at the root of a private GitHub repository. The top level should show package.json, server.mjs, Dockerfile and public/. Keep source files together.
+2. In Google AI Studio Build, use Import from GitHub if available for your account. Select that repository. Preserve the existing static app, service worker and bank. The start command is npm start; there are no npm dependencies to install. npm test checks what the host serves.
+3. Preview the app. Overview should show 531 reviewed questions and five manual sets. Deploy to Cloud Run from AI Studio. The server reads the PORT supplied by the host. The reviewed oral requires no Gemini key. Hosting charges may apply. Choose access settings appropriate for your private bank: anyone allowed to open the app receives its bundled content.
+4. On iPhone, open the deployed HTTPS address directly in Safari. Select Share → Add to Home Screen. Launch from the Home Screen online once. Wait for Offline ready. Keep the same deployed address for later sessions.
+5. Start Manual oral, Session 1. Tap Speak answer and dictate a distinctive answer to CARGO-003, leave the app, turn on airplane mode and reopen it. Resume the oral and check the draft. Complete the main answer and follow-up, tick the rubric, choose its follow-up outcome, and finish. Open Progress and inspect the transcript and marks. Repeat the reopening check on Windows using the same deployed URL.
+6. Test microphone and candidate camera separately. Deny permission once and confirm typed answers still work. Allow camera, enable the preview, and switch to Study to confirm capture stops. Some browser speech recognition requires a network connection.
+
+If the AI Studio account has no repository import option, the same extracted project is runnable locally with Node 20+ using npm start and is packaged for Cloud Run using the supplied Dockerfile. Source import, deployment permissions and device results must be checked in your own account.

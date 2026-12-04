@@ -1,0 +1,9 @@
+All JavaScript syntax checks passed
+Three examiner regression assertions passed
+All service-worker asset paths exist
+Legacy files absent
+Six advisory logic assertions passed
+Centre validation and merge tests passed
+Practice pack and scheduling assertions passed
+Source preservation, excerpt containment, links and enrichment merge passed
+Five advisory ranking and analytics assertions passed

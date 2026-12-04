@@ -1,0 +1,5 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),cp=require('child_process');
+for(const f of ['sw.js',...fs.readdirSync('src').filter(x=>x.endsWith('.js')).map(x=>'src/'+x)])cp.execFileSync(process.execPath,['--check',f]);console.log('All JavaScript syntax checks passed');
+const ctx=vm.createContext({});vm.runInContext(fs.readFileSync('src/examiner.js','utf8')+'\nthis.E=ExaminerEngine;',ctx);const q={question:'What is a lookout?',essential:['maintain proper lookout'],dangerous:['disable radar']};assert(ctx.E.evaluate(q,'disable radar').safetyFlags.includes('disable radar'));assert(ctx.E.evaluate(q,"I don't know").uncertainty);assert(ctx.E.evaluate(q,'disable radar').score<=49);console.log('Three examiner regression assertions passed');
+const sw=fs.readFileSync('sw.js','utf8');const assets=sw.match(/const ASSETS=\[([\s\S]*?)\];/)[1];for(const m of assets.matchAll(/'([^']+)'/g))assert(fs.existsSync(m[1]),m[1]);console.log('All service-worker asset paths exist');
+assert(!fs.existsSync('knowledge/originals'));assert(!fs.existsSync('knowledge/asm-pack.json'));console.log('Legacy files absent');
